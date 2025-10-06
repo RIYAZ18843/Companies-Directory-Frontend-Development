@@ -1,0 +1,242 @@
+[
+{
+"id": 1,
+"name": "Tata Consultancy Services",
+"location": "Mumbai, India",
+"industry": "Information Technology",
+"employees": 607979,
+"foundedYear": 1968
+},
+{
+"id": 2,
+"name": "Infosys Limited",
+"location": "Bengaluru, India",
+"industry": "Information Technology",
+"employees": 317240,
+"foundedYear": 1981
+},
+{
+"id": 3,
+"name": "HCL Technologies Limited",
+"location": "Noida, India",
+"industry": "Information Technology",
+"employees": 227481,
+"foundedYear": 1976
+},
+{
+"id": 4,
+"name": "Wipro Limited",
+"location": "Bengaluru, India",
+"industry": "Information Technology",
+"employees": 234054,
+"foundedYear": 1945
+},
+{
+"id": 5,
+"name": "LTIMindtree Ltd.",
+"location": "Bengaluru, India",
+"industry": "Information Technology",
+"employees": 81650,
+"foundedYear": 1996
+},
+{
+"id": 6,
+"name": "Frontlines Edutech",
+"location": "Kurnool, India",
+"industry": "Information Technology",
+"employees": 93,
+"foundedYear": 2021
+},
+{
+"id": 7,
+"name": "Frontline Media Private Limited",
+"location": "Hyderabad, India",
+"industry": "Information Technology",
+"employees": 150,
+"foundedYear": 2021
+},
+{
+"id": 8,
+"name": "Tech Mahindra",
+"location": "Pune, India",
+"industry": "Information Technology",
+"employees": 150000,
+"foundedYear": 1986
+},
+{
+"id": 9,
+"name": "Cognizant",
+"location": "Chennai, India",
+"industry": "Information Technology",
+"employees": 330000,
+"foundedYear": 1994
+},
+{
+"id": 10,
+"name": "Accenture",
+"location": "Bengaluru, India",
+"industry": "Information Technology",
+"employees": 300000,
+"foundedYear": 1989
+},
+{
+"id": 11,
+"name": "Capgemini",
+"location": "Mumbai, India",
+"industry": "Information Technology",
+"employees": 150000,
+"foundedYear": 1967
+},
+{
+"id": 12,
+"name": "IBM",
+"location": "Bengaluru, India",
+"industry": "Information Technology",
+"employees": 130000,
+"foundedYear": 1911
+},
+{
+"id": 13,
+"name": "Oracle",
+"location": "Mumbai, India",
+"industry": "Information Technology",
+"employees": 50000,
+"foundedYear": 1977
+},
+{
+"id": 14,
+"name": "Mphasis Limited",
+"location": "Bengaluru, India",
+"industry": "Information Technology",
+"employees": 33771,
+"foundedYear": 1998
+},
+{
+"id": 15,
+"name": "Sonata Software",
+"location": "Bengaluru, India",
+"industry": "Information Technology",
+"employees": 6400,
+"foundedYear": 1986
+},
+{
+"id": 16,
+"name": "Coforge",
+"location": "Noida, India",
+"industry": "Information Technology",
+"employees": 25000,
+"foundedYear": 1992
+},
+{
+"id": 17,
+"name": "eClerx",
+"location": "Mumbai, India",
+"industry": "Information Technology",
+"employees": 10000,
+"foundedYear": 2000
+},
+{
+"id": 18,
+"name": "Hexaware Technologies Ltd",
+"location": "Navi Mumbai, India",
+"industry": "Information Technology",
+"employees": 19000,
+"foundedYear": 1990
+},
+{
+"id": 19,
+"name": "ITC Infotech",
+"location": "Kolkata, India",
+"industry": "Information Technology",
+"employees": 11000,
+"foundedYear": 2000
+},
+{
+"id": 20,
+"name": "WNS Global",
+"location": "Mumbai, India",
+"industry": "Information Technology",
+"employees": 49000,
+"foundedYear": 1996
+},
+{
+"id": 21,
+"name": "Zensar Technologies",
+"location": "Pune, India",
+"industry": "Information Technology",
+"employees": 10000,
+"foundedYear": 1997
+},
+{
+"id": 22,
+"name": "Quess Corp Limited",
+"location": "Bengaluru, India",
+"industry": "Information Technology",
+"employees": 17000,
+"foundedYear": 2007
+},
+{
+"id": 23,
+"name": "Cyient",
+"location": "Hyderabad, India",
+"industry": "Information Technology",
+"employees": 10001,
+"foundedYear": 1991
+},
+{
+"id": 24,
+"name": "Birlasoft",
+"location": "Pune, India",
+"industry": "Information Technology",
+"employees": 10000,
+"foundedYear": 1990
+},
+{
+"id": 25,
+"name": "Persistent Systems",
+"location": "Pune, India",
+"industry": "Information Technology",
+"employees": 23500,
+"foundedYear": 1990
+},
+{
+"id": 26,
+"name": "L&T Technology Services",
+"location": "Vadodara, India",
+"industry": "Information Technology",
+"employees": 23812,
+"foundedYear": 2012
+},
+{
+"id": 27,
+"name": "KPIT Technologies",
+"location": "Pune, India",
+"industry": "Information Technology",
+"employees": 12000,
+"foundedYear": 1990
+},
+{
+"id": 28,
+"name": "Zoho Corporation",
+"location": "Chennai, India",
+"industry": "Information Technology",
+"employees": 15000,
+"foundedYear": 1996
+},
+{
+"id": 29,
+"name": "Fractal Analytics",
+"location": "Mumbai, India",
+"industry": "Information Technology",
+"employees": 5000,
+"foundedYear": 2000
+},
+{
+"id": 30,
+"name": "Genpact",
+"location": "Gurgaon, India",
+"industry": "Information Technology",
+"employees": 125000,
+"foundedYear": 1997
+}
+]
